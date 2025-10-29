@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Doggyapp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/Soft_Orange</item>
+        <item name="colorPrimaryVariant">@color/Darker_Orange</item>
+        <item name="colorOnPrimary">@color/Cream</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/Warm_Brown</item>
+        <item name="colorSecondaryVariant">@color/Darker_Brown</item>
+        <item name="colorOnSecondary">@color/Cream</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:textColor">@color/Gray</item>
+
+
+    </style>
+</resources>
